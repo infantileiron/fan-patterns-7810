@@ -1,0 +1,8 @@
+{
+  "revision": 3,
+  "expected_generation": 1,
+  "expected_high_water": 6,
+  "expected_checksum": "7ae7b1e92d1014022231d3a43b941914a282dbab7c24fb2d51a2480e08de22ad",
+  "expected_preview_checksum": "cae0d4a1775333e707c10640c9f438d4fd72afa31c29e398ac5ed3aad6100a39",
+  "require_match": true
+}

@@ -1,0 +1,17 @@
+{
+  "events": [
+    {
+      "id": "FS-130",
+      "sequence": 2,
+      "record": {
+        "id": "FS-130",
+        "type": "image",
+        "title": "描金流水边",
+        "image": "REF-LS-130-09",
+        "motifs": ["gold-outline", "flowing-water"],
+        "paper": "coated",
+        "status": "teaching"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "policy": {
+    "terms": {
+      "round-floral": ["团花", "tuan hua", "round floral"],
+      "reserved-edge": ["留边", "预留边", "liu bian", "reserved edge"],
+      "angler-woodcutter": ["渔樵", "yu qiao", "angler woodcutter"],
+      "diagonal": ["斜折", "xie zhe", "diagonal"],
+      "gold-outline": ["描金", "miao jin", "gold outline", "gold tracing"],
+      "flowing-water": ["流水", "liu shui", "flowing water", "running water"],
+      "broken-symmetry": ["不对称", "bu dui chen", "broken symmetry"]
+    },
+    "min_match": 1,
+    "required_status": "teaching"
+  }
+}
